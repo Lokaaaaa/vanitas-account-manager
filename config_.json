@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "profile_mode": "digital_goods",
+  "app_title": "VANITAS — Inventory & Listing Workflow Manager v1.0",
+  "project_name": "DIGITAL STORE",
+  "feedback_url": "https://t.me/rguvtt",
+  "regions": ["RU", "EU", "GLOBAL"],
+  "default_drop_label": "Базовая комплектация",
+  "heroes_filter": [
+    "Базовая комплектация",
+    "Pro Edition",
+    "VIP Bundle",
+    "Bonus Pack"
+  ],
+  "quick_buttons": [
+    {"short": "+ Pro", "full": "Pro Edition", "color": "#d9534f"},
+    {"short": "+ VIP", "full": "VIP Bundle", "color": "#31b0d5"},
+    {"short": "+ Bonus", "full": "Bonus Pack", "color": "#d4af37"}
+  ],
+  "ai_prompt_template": "Составь продающий заголовок и описание для карточки товара ({project_name}):\n- Регион / Площадка: {region}\n- Статус приоритета: {priority}\n- Комплектация / Характеристики: {hero}\n- Дополнительно: {resources}",
+  "delivery_template": "=== {project_name} ORDER ({region}) ===\n{hero_line}Tier: {tier_line}\n------------------------------------\nLogin / Key: {email}\nAccess Pass: {acc_pass}\nBackup / Mail Pass: {mail_pass}\n------------------------------------\nDetails: {resources}\nThank you for your order! Please confirm delivery."
+}
