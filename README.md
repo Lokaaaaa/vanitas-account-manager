@@ -1,4 +1,4 @@
-# VANITAS — Inventory & Listing Workflow Manager (v1.0)
+VANITAS — Inventory & Listing Workflow Manager (v1.0)
 
 Десктопное приложение на Python (Tkinter + SQLite) для автоматизации учёта цифрового ассортимента, контроля этапов обработки и мгновенной генерации шаблонов карточек для маркетплейсов и торговых площадок.
 
@@ -6,10 +6,12 @@
 
 
 Главное окно управления базой и фильтрами
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/e728b572-822c-4cf0-bc76-7a9ff90c47bc" />
 
 
 Режим потоковой обработки (HUD) и тайм-трекер этапов
 
+<img width="462" height="572" alt="image" src="https://github.com/user-attachments/assets/1dd0892c-4fe0-48f3-8330-1cd8843c87d7" />
 
 Ключевой функционал
 
@@ -23,6 +25,6 @@
 
 Не требует установки сторонних библиотек — работает на стандартном Python 3.8+:
 bash
-python main.py
+python account_manager.py
 Используйте код с осторожностью.
 При первом запуске программа автоматически создаёт локальную базу данных accounts.db с демонстрационными записями.
